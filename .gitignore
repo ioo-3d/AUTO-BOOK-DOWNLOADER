@@ -1,0 +1,17 @@
+# per-machine data & logs (each install keeps its own)
+books.db
+books.db-shm
+books.db-wal
+accounts.txt
+wishlist.txt
+downloads.log
+daily-run.log
+state.json.migrated
+
+# caches & build artifacts
+.read-cache/
+__pycache__/
+.python/
+BookDL.app/
+*.pyc
+.DS_Store
